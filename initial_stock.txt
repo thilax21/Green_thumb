@@ -1,0 +1,6 @@
+1,Fern,3,5
+2,Cactus,7,10
+3,Rose,2,12
+4,Orchid,4,8
+5,Aloe,5,6
+6,Bamboo,6,4
